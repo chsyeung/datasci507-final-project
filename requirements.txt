@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+openpyxl
+statsmodels
+torch
+transformers
+accelerate
+chronos-forecasting==2.3.2
